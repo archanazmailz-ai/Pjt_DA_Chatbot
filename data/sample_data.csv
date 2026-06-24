@@ -1,0 +1,37 @@
+Date,Category,Sales,Quantity,Region,Profit
+2025-01-05,Technology,1500.50,3,North,300.10
+2025-01-12,Furniture,2300.00,5,South,450.00
+2025-01-20,Office Supplies,200.75,10,East,40.15
+2025-02-02,Technology,980.00,2,West,120.50
+2025-02-10,Furniture,1250.00,1,North,200.00
+2025-02-14,Office Supplies,75.25,4,South,10.00
+2025-03-03,Technology,2100.00,6,East,520.00
+2025-03-12,Furniture,760.00,2,West,90.00
+2025-03-22,Office Supplies,310.40,12,North,60.00
+2025-04-01,Technology,450.00,1,South,50.00
+2025-04-11,Furniture,1890.00,3,East,380.00
+2025-04-18,Office Supplies,120.00,6,West,15.00
+2025-05-02,Technology,3050.00,8,North,720.00
+2025-05-09,Furniture,410.00,2,South,55.00
+2025-05-19,Office Supplies,95.50,3,East,12.00
+2025-06-01,Technology,1750.00,4,West,310.00
+2025-06-10,Furniture,230.00,1,North,30.00
+2025-06-21,Office Supplies,450.00,9,South,85.00
+2025-07-03,Technology,990.00,2,East,150.00
+2025-07-12,Furniture,1320.00,4,West,210.00
+2025-07-22,Office Supplies,220.00,5,North,35.00
+2025-08-01,Technology,4100.00,10,South,950.00
+2025-08-11,Furniture,670.00,2,East,80.00
+2025-08-19,Office Supplies,140.00,3,West,20.00
+2025-09-05,Technology,875.00,2,North,95.00
+2025-09-15,Furniture,2400.00,6,South,480.00
+2025-09-26,Office Supplies,305.00,7,East,60.00
+2025-10-02,Technology,1290.00,3,West,180.00
+2025-10-11,Furniture,980.00,2,North,140.00
+2025-10-20,Office Supplies,55.00,1,South,5.00
+2025-11-01,Technology,1450.00,4,East,260.00
+2025-11-09,Furniture,150.00,1,West,20.00
+2025-11-18,Office Supplies,610.00,11,North,120.00
+2025-12-01,Technology,2250.00,5,South,480.00
+2025-12-10,Furniture,330.00,1,East,45.00
+2025-12-20,Office Supplies,410.00,8,West,75.00
